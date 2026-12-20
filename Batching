@@ -1,0 +1,15 @@
+Instead of:
+
+Message 1 → Broker
+Message 2 → Broker
+Message 3 → Broker
+
+Producer can do:
+
+Message 1
+Message 2
+Message 3
+    ↓
+  Batch
+    ↓
+  Broker
